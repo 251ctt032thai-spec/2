@@ -1,0 +1,332 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+header {
+    background-color: rgb(120, 120, 163);
+    display: flex;
+    color: aliceblue;
+    justify-content: space-around;
+}
+.text h1 {
+    margin-bottom: 10px;
+}
+.text h2 {
+    color: rgb(251, 189, 31);
+    margin-bottom: 10px;
+}
+.text p {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 20px;
+}
+img {
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+}
+nav {
+    padding: 40px;
+    display: flex;
+    gap: 80px;
+}
+nav a{
+    font-size: 20px;
+    word-spacing: 3px;
+    color: aliceblue;
+    text-decoration: none;
+}
+.active {
+    background-color: rgb(48, 25, 200);
+    padding: 10px;
+    border-radius: 10px;
+}
+aside{
+    margin-left: 5px;
+    display: flex;
+    background-color: rgb(131, 163, 163);
+}
+.menu {
+    background-color: rgb(91, 91, 124);
+    padding: 10px;
+}
+.menu1 {
+    display: flex;
+    align-items: center;
+}
+.menu1 img{
+    height: 20px;
+    width: 20px;
+}
+.menu1 a{
+    color: aliceblue;
+    text-decoration: none;
+}
+.menu2 {
+    color: aliceblue;
+    padding: 10px;
+    border: solid 1px rgb(17, 101, 179);
+    border-radius: 5px;
+    margin-top: 60px;
+}
+.menu2 p {
+    text-align: center;
+}
+.menu2 a {
+    color: rgb(251, 189, 31);
+    font-weight: bold;
+}
+.ndc{
+    flex: 1;
+    padding: 20px;
+}
+.nd1 {
+    background-color: rgb(12, 12, 72);
+    padding: 40px;
+    color: aliceblue;
+    border-radius: 10px;
+}
+.nd1 h1{
+    margin-bottom: 10px;
+    color: rgb(251, 189, 31);
+}
+.nd1-p {
+    font-size:25px;
+    font-weight: bold;
+}
+.nd1 p{
+    margin-bottom: 10px;
+}
+.nd1 button {
+    background-color: rgb(42, 103, 235);
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+    margin-top: 20px;
+    color: aliceblue;
+    font-weight: bold;
+}
+.h1 {
+    display: flex;
+    justify-content: center;
+}
+.h1 p {
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+.h11 {
+    width: 100px;
+    border-top: solid 1px;
+    margin-right: 20px;
+    color: rgb(255, 255, 255);
+}
+.h12 {
+    width: 100px;
+    border-top: solid 1px;
+    margin-left: 20px;
+    color: rgb(255, 255, 255);
+}
+.nd2 {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    width: 100%;
+    height: 400px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.a1 {
+    text-align: center;
+    background-color: rgb(206, 244, 253);
+    border-radius: 40px;
+    width: 100%;
+}
+.a1 img {
+    height: 200px;
+    width: 95%;
+    border-radius: 40px 40px 0 0;    
+}
+.a1 a {
+    color: rgb(255, 0, 0);
+    font-weight: bold;
+}
+.a1 button {
+    background-color: rgb(42, 103, 235);
+    color: aliceblue;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.a11 {
+    border-top: solid 1px;
+    margin: 10px;
+    color: rgb(33, 188, 255);
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.a2 {
+    text-align: center;
+    background-color: rgb(206, 244, 253);
+    border-radius: 40px;
+    width: 100%;
+}
+.a2 img {
+    height: 200px;
+    width: 95%;
+    border-radius: 40px 40px 0 0;    
+}
+.a2 a {
+    color: rgb(255, 0, 0);
+    font-weight: bold;
+}
+.a2 p {
+    margin-top: 15px;
+}
+.a2 button {
+    background-color: rgb(42, 103, 235);
+    color: aliceblue;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.a21 {
+    border-top: solid 1px;
+    margin: 10px;
+    color: rgb(33, 188, 255);
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.a3 {
+    text-align: center;
+    background-color: rgb(206, 244, 253);
+    border-radius: 40px;
+    width: 100%;
+}
+.a3 img {
+    height: 200px;
+    width: 95%;
+    border-radius: 40px 40px 0 0;    
+}
+.a3 p {
+    margin-top: 15px;
+}
+.a3 a {
+    color: rgb(255, 0, 0);
+    font-weight: bold;
+}
+.a3 button {
+    background-color: rgb(42, 103, 235);
+    color: aliceblue;
+    border-radius: 5px;
+    padding: 5px 15px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.a31 {
+    border-top: solid 1px;
+    margin: 10px;
+    color: rgb(33, 188, 255);
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.nd3 {
+    background-color: rgb(206, 244, 253);
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 70px;
+    border-radius: 10px;
+    gap: 20px;
+}
+.nd3 img {
+    height: 50px;
+    width: 50px;
+    margin-top: 10px;
+}
+.nd31 {
+    margin-top: 15px;
+}
+.nd31 a {
+    font-weight: bold;
+}
+.nd32{
+    padding: 10px 40px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(255, 0, 0);
+    border: solid 2px;
+    border-radius: 5px;
+    margin: 10px;
+    font-size: 25px;
+    font-weight: bold;
+}
+.nd33{
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: bold;
+}
+footer {
+    background-color: rgb(120, 120, 163);
+    color: aliceblue;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height: 100px;
+    align-items: center;
+}
+.c1 {
+    display: flex;
+    align-items: center;
+}
+.c1 img {
+    height: 60px;
+    width: 60px;
+    margin-right: 10px;
+}
+.c1 p {
+    margin-bottom: 5px;
+}
+.c2 {
+    display: flex;
+    align-items: center;
+}
+.c2 img {
+    height: 60px;
+    width: 60px;
+    margin-right: 10px;
+}
+.c2 p {
+    margin-bottom: 5px;
+}
+.c211 {
+    color: rgb(251, 189, 31);
+    font-weight: bold;
+}
+.c3 {
+    display: flex;
+    align-items: center;
+}
+.c3 img {
+    height: 60px;
+    width: 60px;
+    margin-right: 10px;
+}
+.c3 p {
+    margin-bottom: 5px;
+}
+.c311 {
+    color: rgb(251, 189, 31);
+    font-weight: bold;
+}
+.c41 {
+    text-align: end;
+}
+.c4 p {
+    margin-bottom: 5px;
+}
